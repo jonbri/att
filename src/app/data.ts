@@ -26,4 +26,5 @@ export const attendance: OfficeMonth[] = [
   ["Aug 2026", 13, 21],
   ["Sep 2026", 10, 19],
   ["Oct 2026", 9, 20],
+  ["Nov 2026", 10, 15],
 ];
